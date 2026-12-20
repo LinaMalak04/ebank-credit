@@ -17,6 +17,7 @@
     <!-- Chaque membre ajoute ici son module quand il le crée -->
     <modules>
         <module>discovery-service</module>
+        <module>credit-service</module>
     </modules>
 
     <properties>
