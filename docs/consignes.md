@@ -3,9 +3,9 @@
 | Partie | Membre | Branche |
 |---|---|---|
 | 1. Microservice crédit et socle | Lina Malak | `main` |
-| 2. Keycloak, sécurité Gateway, notifications | à confirmer | `keycloak-notifications` |
-| 3. Angular | à confirmer | `angular` |
-| 4. Telegram, MCP, extension | à confirmer | `telegram-mcp` |
+| 2. Keycloak, sécurité Gateway, notifications | amineedarkaoui | `keycloak-notifications` |
+| 3. Angular | majda-22 | `angular` |
+| 4. Telegram, MCP, extension | SolayMan001 | `telegram-mcp` |
 
 Avant de commencer, lisez [les contrats](contrats.md). Commitez chaque étape quand elle fonctionne, depuis votre propre compte. Ne mettez jamais de mot de passe réel ni de token Telegram dans le repo.
 
