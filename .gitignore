@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+.angular/
+.idea/
+*.iml
+.vscode/
+data/
+*.log
+# Secrets : ne jamais les envoyer sur GitHub
+.env
