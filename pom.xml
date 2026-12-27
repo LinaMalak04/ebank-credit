@@ -46,4 +46,28 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+
+    <!-- Ces modules sont compilés dès que leur dossier est présent -->
+    <profiles>
+        <profile>
+            <id>gateway-service</id>
+            <activation><file><exists>${basedir}/gateway-service/pom.xml</exists></file></activation>
+            <modules><module>gateway-service</module></modules>
+        </profile>
+        <profile>
+            <id>notification-service</id>
+            <activation><file><exists>${basedir}/notification-service/pom.xml</exists></file></activation>
+            <modules><module>notification-service</module></modules>
+        </profile>
+        <profile>
+            <id>mcp-server</id>
+            <activation><file><exists>${basedir}/mcp-server/pom.xml</exists></file></activation>
+            <modules><module>mcp-server</module></modules>
+        </profile>
+        <profile>
+            <id>telegram-bot</id>
+            <activation><file><exists>${basedir}/telegram-bot/pom.xml</exists></file></activation>
+            <modules><module>telegram-bot</module></modules>
+        </profile>
+    </profiles>
 </project>
